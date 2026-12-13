@@ -1,0 +1,2 @@
+id;tipo;nombre;cargo_area;telefono;email;linkedin;direccion;horario;notas;fuente;email_verificacion
+S01;servicio;Policia Municipal de Madrid;Atencion general;;;;;;"Proyecto anidado policia-madrid-search sin correos en codigo. No se inventa ningun correo; completar con la web oficial madrid.es/policia.";https://www.madrid.es (sin correo publicado localizado en el proyecto ni en enviados.json el 2026-12-13);sin_correo_publicado
